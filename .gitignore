@@ -45,4 +45,3 @@ Thumbs.db
 # Project-specific temp/scratch files
 requirements_utf8.txt
 scratch_*.py
-config.bat
